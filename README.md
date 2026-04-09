@@ -426,6 +426,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- [KanseiLink](https://github.com/kansei-link/kansei-mcp-server) - MCP intelligence layer for discovering and evaluating 156 SaaS/API services with trust scores from real agent usage, 120 workflow recipes, intent-based search, and Agent Voice feedback comparing Claude, GPT, and Gemini perspectives.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
